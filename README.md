@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@boxyhq](https://github.com/boxyhq) in [boxyhq/saas-starter-kit](https://github.com/boxyhq/saas-starter-kit).** Imported under the **Apache-2.0** license with the original commit history, license, and credits preserved.
-
----
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/boxyhq/jackson/assets/66887028/871d9c0f-d351-49bb-9458-2542830d7910">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/boxyhq/jackson/assets/66887028/4073c181-0653-4d5b-b74f-e7e84fe79da8">
